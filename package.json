@@ -20,7 +20,7 @@
     "prepublishOnly": "pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "devDependencies": {
-    "@types/node": "^22.10.0",
+    "@types/node": "^22.20.8",
     "typescript": "5.9.3",
     "vitest": "^4.0.0"
   }
